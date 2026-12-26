@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<h3 align="center">Hey, ich bin anonymex3 👋</h3>
+<h3 align="center">Hey, ich und mein TEAM machen mit dem VODKA LAUNCHER Projekt WEITER 👋</h3>
 
 <p align="center">
   Ich entwickle <strong>VODKA Community</strong> für Windows weiter.<br>
