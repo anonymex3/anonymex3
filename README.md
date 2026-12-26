@@ -18,6 +18,6 @@
 
 <p align="center">
   <a href="https://github.com/anonymex3/vodka-community/releases/latest"><strong>Aktuelle Version</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/anonymex3/vodka-community#readme">Anleitung</a> &nbsp;·&nbsp;
+  <a href="https://github.com/anonymex3/vodka-community/blob/main/README.md">Anleitung</a> &nbsp;·&nbsp;
   <a href="https://github.com/anonymex3/vodka-community/issues">Support</a>
 </p>
